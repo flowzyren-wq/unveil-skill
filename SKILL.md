@@ -1,5 +1,5 @@
 ---
-name: unveil
+name: unveil-skill
 description: "Bongkar dan pahami aplikasi dari artifact-nya: struktur file, resource, komponen, stack, dan perilaku — dengan bukti untuk tiap kesimpulan."
 version: 1.0.0
 author: Giselle Alyssa Alexia
