@@ -4,6 +4,7 @@ description: "Bongkar dan pahami aplikasi dari artifact-nya: struktur file, reso
 version: 1.0.0
 author: Giselle Alyssa Alexia
 license: MIT
+compatibility: "Python 3 stdlib only. APK flow optionally uses aapt2, apktool, jadx, uber-apk-signer (override with AAPT2, APKTOOL_JAR, JADX, SIGNER). Works with Hermes, Claude Code, Cursor, Codex, and other SKILL.md-compatible agents."
 platforms: [linux, macos, windows]
 metadata:
   hermes:

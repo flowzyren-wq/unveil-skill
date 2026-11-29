@@ -10,12 +10,25 @@ Cocok untuk: APK/IPA yang sumbernya hilang, frontend yang perlu direkonstruksi d
 
 ## Instalasi
 
-Skill ini untuk AI agent (Hermes, Claude, Codex, atau agent lain yang bisa baca `SKILL.md`). Tidak perlu install Python package — semua script memakai stdlib.
+Cukup agent yang bisa baca `SKILL.md`. Nggak ada dependency Python — semua script pakai stdlib.
+
+| Agent | Taruh skill di |
+|---|---|
+| Hermes | `~/.hermes/skills/<kategori>/unveil-skill/` |
+| Claude Code | `~/.claude/skills/unveil-skill/` |
+| Codex / ChatGPT | `~/.agents/skills/unveil-skill/` |
+| Cursor | `<project>/.cursor/skills/unveil-skill/` |
+
+Repo ini sudah nyediain symlink `.agents/skills/unveil-skill` dan `.cursor/skills/unveil-skill` yang nunjuk ke root, jadi setelah clone tinggal dipakai. Kalau mau copy ke lokasi lain, pakai `cp -RL` supaya symlink-nya kebaca isinya:
 
 ```bash
-# Taruh folder ini di skills path agent lu
-cp -r unveil-skill ~/.config/agents/skills/unveil   # contoh; sesuaikan
+git clone <url-repo-ini> unveil-skill
+cp -RL unveil-skill ~/.claude/skills/unveil-skill             # Claude Code
+cp -RL unveil-skill ~/.agents/skills/unveil-skill             # Codex
+cp -RL unveil-skill <project>/.cursor/skills/unveil-skill     # Cursor
 ```
+
+Windows: aktifkan `git config --global core.symlinks true` sebelum clone, atau pakai `cp -RL` di atas.
 
 Tool opsional yang dipakai alur APK: `aapt2`, `apktool`, `jadx`, `uber-apk-signer`. Bisa dioverride lewat env `AAPT2`, `APKTOOL_JAR`, `JADX`, `SIGNER`. Script akan mencatat mana yang tersedia dan mana yang nggak.
 
